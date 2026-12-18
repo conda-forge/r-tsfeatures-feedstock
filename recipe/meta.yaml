@@ -3,7 +3,7 @@
 
 package:
   name: r-tsfeatures
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5eeb239f51552a42900c68895712c1bbcc6a5bb82b5ae33936876b28d80d0cfc
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
